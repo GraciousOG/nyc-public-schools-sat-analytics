@@ -15,7 +15,7 @@ Ahead of the annual education funding round, the **Education Policy & Research T
 All **375 rows and 7 columns** (`school_name`, `borough`, `building_code`, `average_math`, `average_reading`, `average_writing`, `percent_tested`) were validated against the data dictionary:
 
 * **Zero Invalid Scores or Duplicates:** Verified all 375 school names are unique, all section scores fall within the valid 200–800 range, and every `building_code` prefix (`M`, `X`, `K`, `Q`, `R`) matches its assigned borough.
-* **Handling Missing Participation Data:** Identified **20 schools (5.3%)** missing `percent_tested`. Because all 20 schools have valid SAT scores, they were retained for all score and borough analyses (`Q1`–`Q8`, `Q12`–`Q14`), excluded only from participation correlation/quartile calculations (`Q9`-`Q10`), and benchmarked separately in `Q11`.
+* **Handling Missing Participation Data:** Identified **20 schools (5.3%)** missing `percent_tested`. Because all 20 schools have valid SAT scores, they were retained for all score and borough analyses (`Q1`-`Q8`, `Q12`-`Q14`), excluded only from participation correlation/quartile calculations (`Q9`-`Q10`), and benchmarked separately in `Q11`.
 * **Scope & Statistical Guardrails:** Because the dataset reports unweighted school averages rather than individual student counts, all conclusions describe school-level associations rather than student-level causation.
 
 ---
