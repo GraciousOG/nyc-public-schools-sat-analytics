@@ -2,7 +2,7 @@
 
 **Author:** Grace Eneh Ogwuche  
 **Tools:** Python (`pandas`, `numpy`), Data Visualisation, Executive Reporting  
-**Dataset:** `schools.csv` — 375 NYC public high schools across 5 boroughs (school-level averages)
+**Dataset:** `schools.csv` - 375 NYC public high schools across 5 boroughs (school-level averages)
 
 ---
 
